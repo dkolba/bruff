@@ -19,6 +19,38 @@ type ReplayCheckpointFixture = Readonly<{
   totalFrames: number;
 }>;
 
+const isReplayCheckpointFrozen = async (
+  fixture: ReplayCheckpointFixture,
+): Promise<boolean> => {
+  const testApi = window.__bruffTestApi;
+  if (testApi === undefined) {
+    return false;
+  }
+
+  const state = testApi.getState();
+  testApi.loadState({
+    ...state,
+    canvas: fixture.initialCanvas,
+    frameIndex: 0,
+    seed: fixture.seed,
+  });
+
+  Array.from({ length: fixture.totalFrames }, (_unused, frameOffset) => {
+    const frame = frameOffset + 1;
+    fixture.frames
+      .filter((replayFrame) => replayFrame.frame === frame)
+      .reduce((dispatchedCount, replayFrame) => {
+        testApi.dispatchInput(replayFrame.input);
+        return dispatchedCount + 1;
+      }, 0);
+    testApi.stepFrames(1);
+    return frame;
+  });
+
+  await testApi.freezeForSnapshot();
+  return true;
+};
+
 test("freezes a replay checkpoint for a stable canvas screenshot @snapshot", async ({
   page,
 }: {
@@ -27,35 +59,7 @@ test("freezes a replay checkpoint for a stable canvas screenshot @snapshot", asy
   await gotoTestMode(page);
 
   const isFrozen = await page.evaluate(
-    async (fixture: ReplayCheckpointFixture) => {
-      const testApi = window.__bruffTestApi;
-      if (testApi === undefined) {
-        return false;
-      }
-
-      const state = testApi.getState();
-      testApi.loadState({
-        ...state,
-        canvas: fixture.initialCanvas,
-        frameIndex: 0,
-        seed: fixture.seed,
-      });
-
-      Array.from({ length: fixture.totalFrames }, (_unused, frameOffset) => {
-        const frame = frameOffset + 1;
-        fixture.frames
-          .filter((replayFrame) => replayFrame.frame === frame)
-          .reduce((dispatchedCount, replayFrame) => {
-            testApi.dispatchInput(replayFrame.input);
-            return dispatchedCount + 1;
-          }, 0);
-        testApi.stepFrames(1);
-        return frame;
-      });
-
-      await testApi.freezeForSnapshot();
-      return true;
-    },
+    isReplayCheckpointFrozen,
     canonicalFixture,
   );
 
