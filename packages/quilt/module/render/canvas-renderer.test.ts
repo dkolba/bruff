@@ -10,39 +10,30 @@ import type { OverlayDrawPlan, TerrainDrawPlan } from "./map-draw-plan.ts";
 const TILE_PIXEL_SIZE = 16;
 const DOUBLE_TILE = 32;
 
-type CanvasRect = {
-  pixelX: number;
-  pixelY: number;
-  pixelWidth: number;
-  pixelHeight: number;
-};
-
 const createContext = (): QuiltCanvasContext & {
   calls: ReadonlyArray<string>;
 } => {
+  type CanvasRect = {
+    pixelX: number;
+    pixelY: number;
+    pixelWidth: number;
+    pixelHeight: number;
+  };
+
   const calls: Array<string> = [];
+  const createRectLogger =
+    (prefix: string) =>
+    ({ pixelHeight, pixelWidth, pixelX, pixelY }: CanvasRect): void => {
+      calls.push(`${prefix}:${pixelX}:${pixelY}:${pixelWidth}:${pixelHeight}`);
+    };
 
   return {
     calls,
-    clearRect: ({
-      pixelHeight,
-      pixelWidth,
-      pixelX,
-      pixelY,
-    }: CanvasRect): void => {
-      calls.push(`clear:${pixelX}:${pixelY}:${pixelWidth}:${pixelHeight}`);
-    },
+    clearRect: createRectLogger("clear"),
     fill: (path, fillRule = "nonzero"): void => {
       calls.push(`fill:${fillRule}`);
     },
-    fillRect: ({
-      pixelHeight,
-      pixelWidth,
-      pixelX,
-      pixelY,
-    }: CanvasRect): void => {
-      calls.push(`fill:${pixelX}:${pixelY}:${pixelWidth}:${pixelHeight}`);
-    },
+    fillRect: createRectLogger("fill"),
     fillStyle: "#000000",
     restore: (): void => {
       calls.push("restore");
@@ -53,14 +44,7 @@ const createContext = (): QuiltCanvasContext & {
     scale: (scaleX, scaleY): void => {
       calls.push(`scale:${scaleX}:${scaleY}`);
     },
-    strokeRect: ({
-      pixelHeight,
-      pixelWidth,
-      pixelX,
-      pixelY,
-    }: CanvasRect): void => {
-      calls.push(`stroke:${pixelX}:${pixelY}:${pixelWidth}:${pixelHeight}`);
-    },
+    strokeRect: createRectLogger("stroke"),
     translate: (translateX, translateY): void => {
       calls.push(`translate:${translateX}:${translateY}`);
     },

@@ -101,5 +101,4 @@ export class QuiltElement extends HTMLElement {
   }
 }
 
-// eslint-disable-next-line unicorn/no-top-level-side-effects -- Entry point must register the custom element
 customElements.define(QUILT_ELEMENT_NAME, QuiltElement);

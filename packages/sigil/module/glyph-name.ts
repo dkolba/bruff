@@ -107,8 +107,8 @@ const addGlyphToMap = (
 
 const outputGlyphName = (
   glyphName: string,
-  requiredGlyphName: string | undefined,
-): string => requiredGlyphName ?? glyphName;
+  requiredGlyphName: string = glyphName,
+): string => requiredGlyphName;
 
 const firstGlyphEntry = (
   glyphMap: DraftSigilGlyphMap,
