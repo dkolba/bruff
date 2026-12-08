@@ -31,7 +31,7 @@ catalog:
   nyc: 18.0.0
   observable-polyfill: 0.0.29
   playwright: 1.65.2
-  prettier: 3.10.1
+  prettier: 3.10.2
   rimraf: 6.1.4
   typescript-eslint: 8.74.0
   typescript: 7.0.2
