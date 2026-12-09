@@ -25,9 +25,9 @@ catalog:
   eslint-plugin-simple-import-sort: "14.0.0"
   eslint-plugin-tsdoc: 0.5.4
   eslint-plugin-unicorn: 79.0.0
-  eslint-plugin-wc: 3.1.0
-  eslint: 10.15.0
-  globals: 17.14.0
+  eslint-plugin-wc: 3.1.1
+  eslint: 10.16.0
+  globals: 17.15.0
   nyc: 18.0.0
   observable-polyfill: 0.0.29
   playwright: 1.65.2
