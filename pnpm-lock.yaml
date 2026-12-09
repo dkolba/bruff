@@ -34,8 +34,8 @@ catalogs:
       specifier: 4.1.11
       version: 4.1.11
     eslint:
-      specifier: 10.15.0
-      version: 10.15.0
+      specifier: 10.16.0
+      version: 10.16.0
     eslint-plugin-playwright:
       specifier: 2.12.2
       version: 2.12.2
@@ -49,11 +49,11 @@ catalogs:
       specifier: 79.0.0
       version: 79.0.0
     eslint-plugin-wc:
-      specifier: 3.1.0
-      version: 3.1.0
+      specifier: 3.1.1
+      version: 3.1.1
     globals:
-      specifier: 17.14.0
-      version: 17.14.0
+      specifier: 17.15.0
+      version: 17.15.0
     nyc:
       specifier: 18.0.0
       version: 18.0.0
@@ -121,10 +121,10 @@ importers:
         version: 1.65.2
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       eslint-plugin-playwright:
         specifier: 'catalog:'
-        version: 2.12.2(eslint@10.15.0(supports-color@7.2.0))
+        version: 2.12.2(eslint@10.16.0(supports-color@7.2.0))
       nyc:
         specifier: 'catalog:'
         version: 18.0.0(supports-color@7.2.0)
@@ -164,7 +164,7 @@ importers:
         version: 26.6.11
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       prettier:
         specifier: 'catalog:'
         version: 3.10.2
@@ -195,7 +195,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -228,10 +228,10 @@ importers:
         version: 79.0.0(eslint@10.9.1(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       eslint-plugin-wc:
         specifier: 'catalog:'
-        version: 3.1.0(eslint@10.9.1(supports-color@7.2.0))
+        version: 3.1.1(eslint@10.9.1(supports-color@7.2.0))
       globals:
         specifier: 'catalog:'
-        version: 17.14.0
+        version: 17.15.0
       prettier:
         specifier: 'catalog:'
         version: 3.10.2
@@ -264,7 +264,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       observable-polyfill:
         specifier: 'catalog:'
         version: 0.0.29
@@ -307,7 +307,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -337,7 +337,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -374,7 +374,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -420,7 +420,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -450,7 +450,7 @@ importers:
         version: 4.1.11(@vitest/browser@4.1.11)(vitest@4.1.11)
       eslint:
         specifier: 'catalog:'
-        version: 10.15.0(supports-color@7.2.0)
+        version: 10.16.0(supports-color@7.2.0)
       playwright:
         specifier: 'catalog:'
         version: 1.65.2
@@ -1441,8 +1441,8 @@ packages:
       typescript:
         optional: true
 
-  eslint-plugin-wc@3.1.0:
-    resolution: {integrity: sha512-spvXHD2/GTTgYXxFB3xlMThnXGUeNJaiCwWuPGzjDOLXnVGLcQpDt0fyiN6yiLoaLs/yhsj+7G1FpBZKeigCSA==, tarball: https://registry.npmjs.org/eslint-plugin-wc/-/eslint-plugin-wc-3.1.0.tgz}
+  eslint-plugin-wc@3.1.1:
+    resolution: {integrity: sha512-PYN+bmHwV+cyGsoEfwFeHp7lUAbTPuLFmHqfgii6Uaka3vBVUT17axbNEVxJw3HLZVy+4/1a7Q/u0JfkPEZDXg==, tarball: https://registry.npmjs.org/eslint-plugin-wc/-/eslint-plugin-wc-3.1.1.tgz}
     peerDependencies:
       eslint: '>=8.40.0'
 
@@ -1458,8 +1458,8 @@ packages:
     resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==, tarball: https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  eslint@10.15.0:
-    resolution: {integrity: sha512-+5Wg4p+ze3sG1WErYgUO/3H1IQIfFBymVUA0Fo/XTeBOLS6UQIUekpSJ8sdRkn7O7wjh84b55w/roqavH2aScg==, tarball: https://registry.npmjs.org/eslint/-/eslint-10.15.0.tgz}
+  eslint@10.16.0:
+    resolution: {integrity: sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==, tarball: https://registry.npmjs.org/eslint/-/eslint-10.16.0.tgz}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     hasBin: true
     peerDependencies:
@@ -1615,6 +1615,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==, tarball: https://registry.npmjs.org/glob/-/glob-13.0.6.tgz}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.3:
     resolution: {integrity: sha512-A1vjIwC3qpdCso45Iw127gnp7sPhqgY8lUQhDrArIs+GbmfaaVPFuoyy7WyLT9EPZCRZ7j7aLdwUhQmHWesEow==, tarball: https://registry.npmjs.org/glob/-/glob-14.0.3.tgz}
@@ -1624,8 +1625,8 @@ packages:
     resolution: {integrity: sha512-RwMTC61u7hrG3ZJMkZQOK4JLJrKS8QtoTii63EmWvFXHqycY9FObBJQCbsLxSO8kjKhWE5kV1GC+Vb1g3RI0Zg==, tarball: https://registry.npmjs.org/globals/-/globals-17.13.0.tgz}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==, tarball: https://registry.npmjs.org/globals/-/globals-17.14.0.tgz}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==, tarball: https://registry.npmjs.org/globals/-/globals-17.15.0.tgz}
     engines: {node: '>=18'}
 
   graceful-fs@4.2.11:
@@ -2801,9 +2802,9 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.1
 
-  '@eslint-community/eslint-utils@4.10.1(eslint@10.15.0(supports-color@7.2.0))':
+  '@eslint-community/eslint-utils@4.10.1(eslint@10.16.0(supports-color@7.2.0))':
     dependencies:
-      eslint: 10.15.0(supports-color@7.2.0)
+      eslint: 10.16.0(supports-color@7.2.0)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/eslint-utils@4.10.1(eslint@10.9.1(supports-color@7.2.0))':
@@ -3508,9 +3509,9 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-playwright@2.12.2(eslint@10.15.0(supports-color@7.2.0)):
+  eslint-plugin-playwright@2.12.2(eslint@10.16.0(supports-color@7.2.0)):
     dependencies:
-      eslint: 10.15.0(supports-color@7.2.0)
+      eslint: 10.16.0(supports-color@7.2.0)
       globals: 17.13.0
 
   eslint-plugin-simple-import-sort@14.0.0(eslint@10.9.1(supports-color@7.2.0)):
@@ -3540,7 +3541,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.9.1(supports-color@7.2.0)
       find-up-simple: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -3558,7 +3559,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-wc@3.1.0(eslint@10.9.1(supports-color@7.2.0)):
+  eslint-plugin-wc@3.1.1(eslint@10.9.1(supports-color@7.2.0)):
     dependencies:
       eslint: 10.9.1(supports-color@7.2.0)
       is-valid-element-name: 1.0.0
@@ -3575,9 +3576,9 @@ snapshots:
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint@10.15.0(supports-color@7.2.0):
+  eslint@10.16.0(supports-color@7.2.0):
     dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(supports-color@7.2.0))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@7.2.0))
       '@eslint-community/regexpp': 4.12.2
       '@eslint/config-array': 0.23.7(supports-color@7.2.0)
       '@eslint/config-helpers': 0.7.0
@@ -3777,7 +3778,7 @@ snapshots:
 
   globals@17.13.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   graceful-fs@4.2.11: {}
 
