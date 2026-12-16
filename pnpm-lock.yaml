@@ -400,8 +400,8 @@ importers:
         specifier: workspace:0.0.0
         version: link:../utils
       opentype.js:
-        specifier: 2.0.1
-        version: 2.0.1
+        specifier: 2.0.2
+        version: 2.0.2
     devDependencies:
       '@bruff/eslint-config':
         specifier: workspace:0.0.0
@@ -2003,8 +2003,8 @@ packages:
     resolution: {integrity: sha512-4a+OsYv9UktOJKE+l1A4OufDgdRF9PifWj+tJnHURo/P+WOxpG4GzUFL9qCalmWauao6ogiG+QvnCovwPoyAWA==, tarball: https://registry.npmjs.org/obug/-/obug-2.1.4.tgz}
     engines: {node: '>=12.20.0'}
 
-  opentype.js@2.0.1:
-    resolution: {integrity: sha512-P4rQdJ4EY09DSqRk41cFK6Qo25bPVIZXOi23g4E9iJCTFXMsalX+QQfsaSepDAdGDmbO3LzYyF/ksiFDB9E+5Q==, tarball: https://registry.npmjs.org/opentype.js/-/opentype.js-2.0.1.tgz}
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==, tarball: https://registry.npmjs.org/opentype.js/-/opentype.js-2.0.2.tgz}
     hasBin: true
 
   optionator@0.9.4:
@@ -4121,7 +4121,7 @@ snapshots:
 
   obug@2.1.4: {}
 
-  opentype.js@2.0.1: {}
+  opentype.js@2.0.2: {}
 
   optionator@0.9.4:
     dependencies:
