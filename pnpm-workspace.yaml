@@ -33,7 +33,7 @@ catalog:
   playwright: 1.65.2
   prettier: 3.10.3
   rimraf: 6.1.5
-  typescript-eslint: 8.74.0
+  typescript-eslint: 8.75.0
   typescript: 7.0.2
   vite-plugin-istanbul: 9.0.1
   vite: 8.4.4
