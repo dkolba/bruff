@@ -21,21 +21,21 @@ catalog:
   "@vitest/browser": 4.1.11
   "@vitest/browser-playwright": 4.1.11
   "@vitest/coverage-v8": 4.1.11
-  eslint-plugin-playwright: 2.12.2
+  eslint-plugin-playwright: 2.12.3
   eslint-plugin-simple-import-sort: "14.0.0"
   eslint-plugin-tsdoc: 0.5.4
-  eslint-plugin-unicorn: 79.0.0
+  eslint-plugin-unicorn: 80.0.0
   eslint-plugin-wc: 3.1.1
-  eslint: 10.16.0
+  eslint: 10.17.0
   globals: 17.15.0
   nyc: 18.0.0
   observable-polyfill: 0.0.29
   playwright: 1.65.2
   prettier: 3.10.3
   rimraf: 6.1.5
-  typescript-eslint: 8.74.0
+  typescript-eslint: 8.76.0
   typescript: 7.0.2
   vite-plugin-istanbul: 9.0.1
-  vite: 8.4.3
+  vite: 8.4.4
   vitest: 4.1.11
   zod: 4.6.7
