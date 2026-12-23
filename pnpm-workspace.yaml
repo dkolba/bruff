@@ -16,7 +16,7 @@ catalog:
   "@changesets/cli": 3.2.0
   "@eslint/js": 10.0.1
   "@fast-check/vitest": 0.6.2
-  "@playwright/test": 1.65.2
+  "@playwright/test": 1.66.0
   "@types/node": 26.6.12
   "@vitest/browser": 4.1.11
   "@vitest/browser-playwright": 4.1.11
@@ -30,7 +30,7 @@ catalog:
   globals: 17.15.0
   nyc: 18.0.0
   observable-polyfill: 0.0.29
-  playwright: 1.65.2
+  playwright: 1.66.0
   prettier: 3.10.3
   rimraf: 6.1.5
   typescript-eslint: 8.76.0
